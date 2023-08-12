@@ -44,6 +44,14 @@ How to use the Full On-chain NFT Checker Chrome Extension:
 2. **Browse Specific Collections or NFTs**: The extension automatically analyses NFTs on individual collection or NFT pages. Note: The general TOP page or pages listing multiple collections aren't analyzed.
 3. **Get Instant Feedback**: The extension provides real-time feedback on the NFT's storage type.
 
+**NFT(Item)Page**
+
+<img width="843" alt="スクリーンショット 2023-08-12 9 02 42" src="https://github.com/yuki0627/full-onchain-nft-checker/assets/4207751/3b243666-23b5-4814-bd2f-c7333038735d">
+
+**CollectionPage**
+
+<img width="1062" alt="スクリーンショット 2023-08-12 9 02 15" src="https://github.com/yuki0627/full-onchain-nft-checker/assets/4207751/a6443749-ad73-41c8-9357-16e0156d20b5">
+
 ---
 
 ## Troubleshooting
