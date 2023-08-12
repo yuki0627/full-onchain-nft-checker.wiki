@@ -71,5 +71,5 @@ Having issues with the extension? Check our common problems and solutions:
 Your feedback is valuable to us! If you face any issues or have suggestions, please:
 
 - **Raise an Issue**: Use our [GitHub repository](https://github.com/yuki0627/full-onchain-nft-checker/) to report problems or suggest features.
-- **Contact Us**: Reach out through my profile [page](https://github.com/yuki0627).
+- **Contact Us**: Reach out through a developer profile [page](https://github.com/yuki0627).
 
