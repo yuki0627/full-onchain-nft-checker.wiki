@@ -62,7 +62,7 @@ Having issues with the extension? Check our common problems and solutions:
   - **Solution**: Ensure you've followed the installation steps correctly, especially the 'Load in Chrome' step.
 
 - **Issue**: NFTs on the main or multiple collection pages aren't being analyzed.
-  - **Solution**: The extension is designed to analyze NFTs only on specific collection or individual NFT pages.
+  - **Solution**: The extension is designed to analyze NFTs only on collection or individual NFT pages.
 
 ---
 
