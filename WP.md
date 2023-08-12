@@ -18,10 +18,6 @@ Our overarching mission, underscored by a profound commitment to transparency an
 
 ## Team's Strategic Roadmap
 
-- **1H 2023 (Until June): Prototype Development Phase**
-    - Genesis of the prototype
-    - Facilitation of Testnet support
-
 - **2H 2023 (July - December): Product Release Phase**
     - Integration of Mainnet support
     - Launch on the Chrome Web Store
@@ -36,4 +32,4 @@ Our overarching mission, underscored by a profound commitment to transparency an
 
 ## Support & Feedback Mechanisms
 
-For astute feedback and superior support, stakeholders are encouraged to engage with us directly via our GitHub repository or dedicated Slack channels.
+For astute feedback and superior support, stakeholders are encouraged to engage with us directly via our [GitHub](https://github.com/yuki0627/full-onchain-nft-checker) repository or dedicated [Slack channels](https://join.slack.com/t/fullonchainnf-ei32517/shared_invite/zt-211vawome-enai9mq3Xjdy61UzjqfyHg).
